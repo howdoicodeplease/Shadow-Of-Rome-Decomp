@@ -1,0 +1,421 @@
+{
+  "classACTOR": [
+    "void actor_nouse()"
+  ],
+  "classACT_ATR": [
+    "unsigned int data_set(unsigned char* p0, unsigned int p1)",
+    "int hit_attribute_change(ACT_ATR_PARAM* p0, unsigned char p1, unsigned char p2)"
+  ],
+  "classADJ_SCR": [
+    "void floor_check_ratio_set(float p0)",
+    "void rad_set(float p0, int p1)"
+  ],
+  "classADJ_SCR_CYLINDER": [
+    "int floor_check(float* pHeight)",
+    "void vertical_size_get(float* pUpper, float* pLower, int no)",
+    "void vertical_size_set(float p0, float p1, int p2)"
+  ],
+  "classADJ_SCR_LINE": [
+    "void init(classADJ_SCR_MAN* p0, void* p1)",
+    "void init_indirect(classADJ_SCR_MAN* pManager, float (*pPos0)[4], float (*pPos1)[4], void* pParent)"
+  ],
+  "classADJ_SCR_MAN": [
+    "int model_valid_check()"
+  ],
+  "classANM_SPR": [
+    "int tex_data_set(classTEX_HANDLE* p0)"
+  ],
+  "classAREA": [
+    "void voice_req(int)"
+  ],
+  "classAVOID_OBJ": [
+    "void form_set(int p0, float p1, float p2, float p3)",
+    "void init(classOBJ_MODEL* p0)"
+  ],
+  "classAVOID_OBJ_MAN": [
+    "void init()",
+    "void prepare()"
+  ],
+  "classBGM_TASK": [
+    "long bgm_fade_ck_all()",
+    "long bgm_play_ck_all()"
+  ],
+  "classBRIEFING_MEMO": [
+    "int exit()"
+  ],
+  "classCAMERA_CTRL": [
+    "int aux_control_end()"
+  ],
+  "classCHARACTER": [
+    "void com_attack_init(int id, int type, int timer)",
+    "void appeal_ctrl()",
+    "int com_attack_move()",
+    "void item_info_init()",
+    "void item_info_set(int p0, int p1)",
+    "void muteki_ctrl()",
+    "int pause_able_check()",
+    "void quick_shot_init(short p0, short p1)",
+    "void stun_ctrl()",
+    "classWEAPON* weapon_break(int p0)"
+  ],
+  "classCINESCO": [
+    "void init()"
+  ],
+  "classCOCKPIT": [
+    "void init()",
+    "void salvo_disp_init(int p0, int p1, int p2)",
+    "void Set_Erase_MessageId(short p0)"
+  ],
+  "classCOLOSSEUM": [
+    "int rescue_battle_cage_flag_get()",
+    "int team_battle_area_act_get(int p0)",
+    "void team_battle_area_act_set(int p0, classCHARACTER* p1)",
+    "int team_battle_reader_get(int p0)",
+    "int team_battle_stone_area_get(int p0)",
+    "void team_battle_stone_area_set(int p0, EMPLOT_INDICATE_AREA_WORK* p1)",
+    "void team_battle_sub_free(int team, classCHARACTER* pSub)",
+    "int team_battle_sub_get(int p0)",
+    "void team_battle_sub_set(int p0, classCHARACTER* p1)"
+  ],
+  "classCTRL": [
+    "void ctrl_quit()"
+  ],
+  "classEFC_SYS": [
+    "void game_init()",
+    "void move_before()"
+  ],
+  "classEFC_SYS_COMMON": [
+    "void move_ready_common()"
+  ],
+  "classEFFANIM": [
+    "void init()",
+    "void reset()"
+  ],
+  "classEFFECT": [
+    "void entry0e_extra_circle()"
+  ],
+  "classEMNPC_CORE": [
+    "void burned_change_set(int p0)",
+    "void core_erase()",
+    "int counter_guard_reaction_check()",
+    "void dead_start()",
+    "void em_com_attack_ctrl_init(int id, int type, int timer)",
+    "void em_com_attack_prepare()",
+    "int fall_start()",
+    "int fracture_check(int parts)",
+    "void helmet_release_set()",
+    "void hold_damage_parent_set(classCHARACTER* p0, int p1)",
+    "void move_start(int p0)",
+    "void talk_quit()",
+    "void total_damage_add(int dmg)",
+    "void total_damage_reset()"
+  ],
+  "classEMNPC_UNIT": [
+    "void core_erase()",
+    "void emnpc_unit_quit()",
+    "void item_info_init()",
+    "void item_info_set(int p0, int p1)",
+    "void unit_damage()",
+    "void unit_die()"
+  ],
+  "classEM_CONTROLLER": [
+    "void after()",
+    "void after_sp1()",
+    "void ctrl_env_set(int p0, classWORK_CORE* p1)",
+    "void equip_om_ofs_set(classOM* p0, float p1, float p2, float p3, short p4, short p5, short p6)",
+    "void pl_protect_timer_ctrl()",
+    "void sensor_exec()",
+    "void sensor_suspend()",
+    "void target_protect()"
+  ],
+  "classEM_CTRLCODE": [
+    "void preset_func_entry(void* p0)",
+    "void prog_break()",
+    "void run_thread_resume_flag_reset()",
+    "void task_wait_break(EMC_THREAD_WORK* p0)",
+    "void thread_all_suspend()",
+    "void thread_chg_reserve(int p0, int p1)",
+    "void thread_chg_reserve_cancel()",
+    "void thread_flow_reset(int p0)",
+    "void thread_mask(int p0)",
+    "void thread_reset(int p0)",
+    "void thread_unmask(int p0)"
+  ],
+  "classEM_CTRLCODE_MAN": [
+    "void area_init()",
+    "EMC_INFO* info_search_by_file_id(unsigned int file_id)",
+    "EMC_INFO* info_search_by_prog_id(unsigned int prog_id)",
+    "void init()",
+    "void world_init()"
+  ],
+  "classEM_SHARING": [
+    "void init(classOBJ_MODEL* p0)",
+    "void sight_search_check_bit_set()",
+    "classOBJ_MODEL* sight_search_end()"
+  ],
+  "classEM_SHARING_MAN": [
+    "void init()",
+    "void scene_init()"
+  ],
+  "classENEMY_MAN": [
+    "void alert_timer_draw()",
+    "void append_set_init()",
+    "void append_set_reset()",
+    "void em_flag_frame_init()",
+    "void init()",
+    "void live_num_entry(classEMNPC_CORE* p0)",
+    "void set_fail_num_remove(classEMNPC_CORE* p0)",
+    "void set_fail_num_set(classEMNPC_CORE* p0)",
+    "void set_num_entry(classEMNPC_CORE* p0)",
+    "void vanish_set(classEMNPC_CORE* p0)"
+  ],
+  "classENEMY_PLOT": [
+    "void init()"
+  ],
+  "classEVENT": [
+    "int ev_parts_set()",
+    "int ev_work_pull_id()",
+    "int ev_work_pull_sp_id()",
+    "int ev_voice_set()",
+    "int ev_area_return()",
+    "int ev_bgm_play()",
+    "int ev_camera_adj()",
+    "int ev_camera_spd()",
+    "int ev_cap_mot_set()",
+    "int ev_cpsave_jmp()",
+    "int ev_event_jmp()",
+    "int ev_frame_base_set()",
+    "int ev_light_set()",
+    "int ev_mapselect_jmp()",
+    "int ev_mot_set()",
+    "int ev_movie_play()",
+    "int ev_nop()",
+    "int ev_no_set()",
+    "int ev_parent_set()",
+    "int ev_player_change()",
+    "int ev_result_jmp()",
+    "int ev_roll_jmp()",
+    "int ev_scene_chg()",
+    "int ev_scene_set()",
+    "int ev_script_end()",
+    "int ev_set_begin_cut()",
+    "int ev_set_end_cut()",
+    "int ev_se_call()",
+    "int ev_sp_work_pull()",
+    "int ev_story_jmp()",
+    "int ev_telop_jmp()",
+    "int ev_work_except()",
+    "int ev_work_set()",
+    "void init()"
+  ],
+  "classFADE_TASK": [
+    "void fade_off()"
+  ],
+  "classFREE_MAN": [
+    "void background_load()",
+    "void free_man_init()"
+  ],
+  "classHEAP": [
+    "unsigned int get_left_space()",
+    "void init(void* pMem_adr, unsigned int heap_size)"
+  ],
+  "classHIT_MAN": [
+    "void init()",
+    "void que_clear()",
+    "void relation_weapon_type_set(int p0)"
+  ],
+  "classIK_AREA": [
+    "void init()"
+  ],
+  "classITEM_DISP": [
+    "void get_item(unsigned int item_id, unsigned int item_work_id)"
+  ],
+  "classLIGHT": [
+    "void area_init()",
+    "void init()"
+  ],
+  "classLOCKON_MAN": [
+    "void init()",
+    "void pl_check_model_set(int model)",
+    "void que_clear()"
+  ],
+  "classMDR_MAN": [
+    "void init()"
+  ],
+  "classMD_SYS": [
+    "void tex_mover_init()"
+  ],
+  "classMESSAGE": [
+    "void default_data_init()"
+  ],
+  "classMESS_SEQ": [
+    "int seq_init()"
+  ],
+  "classMODEL": [
+    "void draw_entry_main(QWORD* pTag_addr)",
+    "void draw_entry(QWORD* pTag_addr)",
+    "void parts_disp_left_hand(int no)",
+    "void parts_disp_right_hand(int no)"
+  ],
+  "classMODEL_BASE": [
+    "void parts_disp_auto(int Parts_no)",
+    "void parts_disp_off(int Parts_no)",
+    "void parts_disp_on(int Parts_no)",
+    "void set_micro_code(MD_PARTS_WORK* p0, unsigned int p1)",
+    "void set_parts_vu_type(unsigned int p0, unsigned int p1)",
+    "void parts_disp_auto()"
+  ],
+  "classMODEL_SCR": [
+    "void scissor_auto()",
+    "void scissor_on()"
+  ],
+  "classMOTION_BASE": [
+    "void base_init()",
+    "void hokan()",
+    "unsigned int move(float*)",
+    "void prepare()",
+    "unsigned int regist(unsigned int p0)",
+    "unsigned int set(unsigned int, float*)",
+    "void setup(classMODEL* pModel, unsigned int seq_mask)"
+  ],
+  "classMOTION_SPLINE": [
+    "int attr_get(unsigned int work_attr)",
+    "int frame_add_get(unsigned int work_attr)",
+    "int seq_get(unsigned int work_attr)",
+    "int seq_old_get(unsigned int work_attr)"
+  ],
+  "classNOISE_SPOT_MAN": [
+    "void init()"
+  ],
+  "classOM": [
+    "void core_quit()"
+  ],
+  "classOM_COLOR": [
+    "void init()"
+  ],
+  "classPAPER": [
+    "void next_paper(unsigned char page, unsigned char num, unsigned short top)",
+    "void prev_paper(unsigned char page, unsigned char num, unsigned short top)"
+  ],
+  "classPAUSE_MENU": [
+    "void data_init()",
+    "void exit()"
+  ],
+  "classPHYSICS": [
+    "void draw()",
+    "float get_hit_power(unsigned int p0)",
+    "void physics_jnt_disable(unsigned int p0)"
+  ],
+  "classPL_CHANGE": [
+    "void init()"
+  ],
+  "classPOS_INFO_MAN": [
+    "void init()"
+  ],
+  "classPRIM_OT": [
+    "void entry(void* pPrim, unsigned int depth)",
+    "void init(unsigned int* pOt, unsigned int depth)"
+  ],
+  "classPRINT": [
+    "void set_draw_page(unsigned char page)",
+    "int mm(short a, short b, unsigned short c, const char* fmt, ...)",
+    "void packet_init()",
+    "void tex_entry(classTEX_HANDLE* pHandle)"
+  ],
+  "classRACE_ROUTE": [
+    "void init()",
+    "int node_num_get()"
+  ],
+  "classRESOURCE": [
+    "void init(unsigned char flag)"
+  ],
+  "classSALVO_CHECK": [
+    "void init()",
+    "unsigned int bird_kill_counter_up()",
+    "unsigned int chop_counter_up()",
+    "unsigned int decius_nail_counter_up()",
+    "unsigned int fracture_counter_up()",
+    "unsigned int fury_counter_up()",
+    "unsigned int om30_break_counter_up()",
+    "unsigned int throw_hit_counter_up()",
+    "unsigned int throw_in_counter_up()"
+  ],
+  "classSAVEDATA": [
+    "void pl_change(unsigned char id, unsigned char kind)",
+    "int get_career(int idx)"
+  ],
+  "classSAVELOAD": [
+    "void icon_adr_set(unsigned char* ptr, int size)"
+  ],
+  "classSCENARIO": [
+    "unsigned char item_check(unsigned char admn_id, unsigned int no)"
+  ],
+  "classSCR": [
+    "void set_scene_fog_c()",
+    "void set_scene_fog_wb()"
+  ],
+  "classSCREEN_EFFECT": [
+    "void init()",
+    "void prepare()",
+    "void quake_on(unsigned char p0, unsigned short p1, unsigned short p2, unsigned short p3)"
+  ],
+  "classSHADOW": [
+    "void move()"
+  ],
+  "classSHADOW_CTRL": [
+    "void init()"
+  ],
+  "classSHOP": [
+    "void data_init()"
+  ],
+  "classSNDDRV": [
+    "void set_se_object(unsigned int obj_num)",
+    "void set_volume_curv(signed char* addr)",
+    "void se_kill(unsigned int p0, unsigned int p1)"
+  ],
+  "classTASK": [
+    "void signal(unsigned int p0)",
+    "void stack_alloc(unsigned int p0, unsigned int p1, unsigned int p2)",
+    "unsigned int status(unsigned int p0)",
+    "void suspend(unsigned int p0)"
+  ],
+  "classTEX_HANDLE": [
+    "unsigned int get_mip_lv(int p0)"
+  ],
+  "classVRAM": [
+    "void clut_frame_create(unsigned int p0, unsigned int p1, unsigned short p2)"
+  ],
+  "classWATER": [
+    "unsigned int init()"
+  ],
+  "classWATER_SURFACE": [
+    "void disp_off()",
+    "void disp_on()"
+  ],
+  "classWEAPON": [
+    "void status_set(int p0)",
+    "void weapon_move_other()",
+    "void weapon_quit()"
+  ],
+  "classWEAPON_MAN": [
+    "void area_init()",
+    "void init()"
+  ],
+  "classWEAPON_SUPPLY": [
+    "void weapon_supply_init(unsigned char p0)"
+  ],
+  "classWIND": [
+    "void init()"
+  ],
+  "classWORK_MAN": [
+    "classOBJ_MODEL* malloc(unsigned int group, unsigned int id, unsigned int type, unsigned int kind)",
+    "void free(classOBJ_MODEL* p0)"
+  ],
+  "classWORLD_MAP": [
+    "void init()"
+  ],
+  "classWP_CHANGE": [
+    "int exit()",
+    "int main()"
+  ]
+}

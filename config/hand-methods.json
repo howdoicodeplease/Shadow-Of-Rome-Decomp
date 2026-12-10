@@ -1,0 +1,49 @@
+{
+  "classCHARACTER": [
+    "int com_attack_move()",
+    "void com_attack_init(int id, int type, int timer)",
+    "void stun_ctrl()"
+  ],
+  "classCOLOSSEUM": [
+    "void team_battle_sub_free(int team, classCHARACTER* pSub)"
+  ],
+  "classEMNPC_CORE": [
+    "void helmet_release_set()",
+    "void em_com_attack_ctrl_init(int id, int type, int timer)",
+    "int fracture_check(int parts)",
+    "void total_damage_add(int dmg)"
+  ],
+  "classENEMY_MAN": [
+    "void alert_timer_draw()"
+  ],
+  "classEVENT": [
+    "int ev_se_call()"
+  ],
+  "classLOCKON_MAN": [
+    "void pl_check_model_set(int model)"
+  ],
+  "classMODEL": [
+    "void draw_entry(QWORD* pTag_addr)",
+    "void draw_entry_main(QWORD* pTag_addr)",
+    "void parts_disp_left_hand(int no)",
+    "void parts_disp_right_hand(int no)"
+  ],
+  "classMODEL_BASE": [
+    "void parts_disp_auto()"
+  ],
+  "classMODEL_SCR": [
+    "void scissor_auto()"
+  ],
+  "classSAVEDATA": [
+    "void pl_change(unsigned char id, unsigned char kind)"
+  ],
+  "classSNDDRV": [
+    "void set_volume_curv(signed char* addr)"
+  ],
+  "classWEAPON": [
+    "void weapon_move_other()"
+  ],
+  "classWORK_MAN": [
+    "classOBJ_MODEL* malloc(unsigned int group, unsigned int id, unsigned int type, unsigned int kind)"
+  ]
+}

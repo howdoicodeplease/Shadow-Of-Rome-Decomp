@@ -1,0 +1,32 @@
+# Agent instructions: Shadow of Rome decomp
+
+Byte-matching decompilation of SLES_529.50 (PS2) with CodeWarrior 3.0b38.
+
+Read these before matching anything:
+
+- `TOOLS.md`: the loop for one function, every tool in `tools/` (including
+  `families.py`, `skeleton.py`, `autodraft.py`, `inline_miner.py`, `climb.py`, `flywheel.py`, `unregistered.py`, `helper_scan.py`, `regalloc.py`,
+  `flag_sweep.py`, `shuffle.py`, `siblings.py`, `blame.py`, `asm_probe.py`,
+  `types_harvest.py`), the group
+  helper scripts, and the matching tricks by symptom. Check it before
+  writing a throwaway script; the tool probably exists.
+- `HANDOFF.md`: short workflow for moving a function to C.
+- `PARALLEL.md`: rules when several sessions share this folder (who runs the
+  gate and commits, staging folders, shared headers).
+
+Hard rules: never hand-edit `config/retail-functions.json` (register through
+`finalize.py --no-gate --no-docs` or `register_function.py`); never change an
+existing helper in `src/include/vu0.h`; only the group1 session runs the gate
+and commits. Run commands from `decomp/` with `python -B`.
+
+No inline asm outside `src/include/vu0.h` helpers, not even `asm("nop")`
+filler: `finalize.py` refuses such a source and the gate's `asm_check.py`
+step fails on any new one. The 113 registered before 2026-12-05
+(`config/asm-in-c.json`, listed in `build/asm_audit.md`) stay registered but
+count as "C with inline asm", apart from clean C in STATUS.md/README.md.
+
+When you find a new trick, add it to `TOOLS.md` section 6 under its symptom
+(or tell the group1 session to), and park unfinished functions in your
+group's near-miss ledger (`build/<group>/near*miss*.txt`, one line with
+`0xADDR name N words: ... Source build/...`) so `tools/shuffle.py batch`
+can pick them up.

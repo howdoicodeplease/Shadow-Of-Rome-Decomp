@@ -1,0 +1,11 @@
+/build/
+/tools/__pycache__/
+/glass/src-tauri/target/
+/config/*.bak*
+__pycache__/
+/config/*.lock
+/config/*.tmp
+/src/_staging*/
+
+# Assembly transcriptions are retail code: generate them with tools/asm_generate.py
+/src/asm/*.s

@@ -1,0 +1,22 @@
+{
+  "address": "0x2aa590",
+  "symbol": "ev_work_pull_id__10classEVENTFv",
+  "size": 256,
+  "source": "decomp/build/near-manual/0x2aa590/best.cpp",
+  "include": "decomp/build/near-manual/0x2aa590",
+  "compiler": "3.0.1b119-040914",
+  "opt": "-O3",
+  "extra_flags": [
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "retail_malloc__13classWORK_MANFUiUiUiUi=0x16f040",
+    "g_addr_4e69e0=0x4e69e0"
+  ],
+  "auto": "all",
+  "variants": "decomp/config/regsearch/0x2aa590.variants.json"
+}

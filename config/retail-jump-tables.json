@@ -1,0 +1,30 @@
+{
+  "sha256": "7d6133258ae1c5bc16ea5db98b8860045da34fcbefc5211648ad8c56525d9f10",
+  "tables": [
+    {
+      "entry": "0x1014e0",
+      "site": "0x101544",
+      "base": "0x496740",
+      "count": 59,
+      "evidence": "The unsigned bounds check at 0x101524 limits dispatch to indices below 59. The code scales the index by four and loads the jump target from 0x496740."
+    }
+  ],
+  "external_entries": [
+    {
+      "address": "0x10f530",
+      "evidence": "Reached by the direct jump at 0x10f664. It starts immediately after jr ra at 0x10f528 and the stack-restore delay slot."
+    },
+    {
+      "address": "0x11ad70",
+      "evidence": "Reached by the direct jump at 0x1190a4. It starts immediately after jr ra at 0x11ad68 and the stack-restore delay slot."
+    }
+  ],
+  "syscall_continuations": [
+    {
+      "entry": "0x10fba8",
+      "site": "0x10fbb8",
+      "selector_immediate": -47,
+      "evidence": "The instruction at 0x10fbbc consumes v0 and the following paths restore the stack and return. Follow that continuation only under the assumption that the syscall returns."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+extern "C" void retail_free__9classHEAPFPv(void*, void*);
+extern "C" void retail_hit_delete__12classACT_ATRFP13ACT_ATR_PARAM(void*, void*);
+extern "C" void retail_remove_add_model__16classADJ_SCR_MANFP19ADJ_SCR_PRIM_HANDLE(void*, void*);
+extern unsigned char DAT_004bd6c0;
+extern unsigned char DAT_004c8a60;
+extern unsigned char DAT_004c8ad0;
+extern unsigned char DAT_004e8080;
+
+struct OM_TAIL {
+    void* f0;
+    void* f4;
+    unsigned int unk8;
+    unsigned int unk12;
+    union { unsigned char flag16; unsigned int word16; };
+};
+
+class classOM {
+public:
+    unsigned char pad0[0x76c];
+    void* p76c;
+    unsigned char pad1[0x10];
+    OM_TAIL tail;
+};
+
+void Om56_quit_prog(classOM* pOm)
+{
+  OM_TAIL* tail = &pOm->tail;
+
+  if ((tail->flag16 != '\0') && (pOm->p76c != (void *)0x0)) {
+    retail_remove_add_model__16classADJ_SCR_MANFP19ADJ_SCR_PRIM_HANDLE((void*)(&DAT_004c8a60), pOm->p76c);
+    retail_remove_add_model__16classADJ_SCR_MANFP19ADJ_SCR_PRIM_HANDLE((void*)(&DAT_004c8ad0), (void*)((char*)pOm->p76c + 12));
+    tail->flag16 = 0;
+  }
+  if (tail->f0 != (void *)0x0) {
+    retail_free__9classHEAPFPv((void*)(&DAT_004bd6c0), tail->f0);
+  }
+  if (tail->f4 != (void *)0x0) {
+    retail_hit_delete__12classACT_ATRFP13ACT_ATR_PARAM((void*)(&DAT_004e8080), tail->f4);
+  }
+  return;
+
+}

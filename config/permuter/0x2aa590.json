@@ -1,0 +1,19 @@
+{
+  "address": "0x2aa590",
+  "function": "ev_work_pull_id",
+  "size": 256,
+  "source": "decomp/config/permuter/0x2aa590.base.c",
+  "compiler": "3.0.1b119-040914",
+  "opt": "-O3",
+  "extra_flags": [
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "retail_malloc__13classWORK_MANFUiUiUiUi=0x16f040",
+    "g_addr_4e69e0=0x4e69e0"
+  ]
+}

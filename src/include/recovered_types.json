@@ -1,0 +1,1264 @@
+{
+  "elf_sha256": "7d6133258ae1c5bc16ea5db98b8860045da34fcbefc5211648ad8c56525d9f10",
+  "roots": [
+    "0x469dd",
+    "0x26207",
+    "0xd609",
+    "0x8f7b30",
+    "0x2bfee6",
+    "0x19a7d",
+    "0x1a0ca",
+    "0x69c2a",
+    "0x2430f",
+    "0x4dc92",
+    "0x2a456",
+    "0x41e58",
+    "0x7954d",
+    "0xce841",
+    "0x42302",
+    "0xa876d",
+    "0x42bca",
+    "0x65fe9",
+    "0xbf566",
+    "0x106a22",
+    "0x41588",
+    "0x68865",
+    "0x4e14d",
+    "0x61ab2",
+    "0x75164",
+    "0x2aebc5",
+    "0x44cf3a",
+    "0x2b0159",
+    "0x2bde29",
+    "0x4de90",
+    "0x7da31",
+    "0xc62ab",
+    "0x94bfc",
+    "0x57e4e",
+    "0x9b2c4",
+    "0x92f93",
+    "0x4b68e",
+    "0xc9e87",
+    "0x5f292",
+    "0xa61ea",
+    "0x67934",
+    "0x64658",
+    "0x14427",
+    "0x4686e",
+    "0x13a8e",
+    "0x680de",
+    "0x188f3",
+    "0xb5152",
+    "0x50117",
+    "0x167a4",
+    "0x7afc1",
+    "0xc3f702",
+    "0x47152",
+    "0x68291",
+    "0x1a42b",
+    "0xcc7e5",
+    "0xd2590",
+    "0x9a835",
+    "0x88939",
+    "0x5e45e",
+    "0x6112b",
+    "0x920c",
+    "0xb1a2",
+    "0xa832",
+    "0x2501a9",
+    "0x4c431",
+    "0x48b45",
+    "0x57114",
+    "0xa6deb",
+    "0x2494a7",
+    "0x1af60",
+    "0x9caa8",
+    "0x5e2ea",
+    "0x51387b"
+  ],
+  "emitted_types": 140,
+  "layout_assertions": 140,
+  "output": "decomp\\src\\include\\recovered_types.h",
+  "pads": [
+    {
+      "type": "CMS_BGM_STREAM",
+      "bytes": 2
+    },
+    {
+      "type": "CMS_BGM_STREAM",
+      "bytes": 2
+    },
+    {
+      "type": "CMS_BGM_STREAM",
+      "bytes": 3
+    },
+    {
+      "type": "sceMpeg",
+      "bytes": 4
+    },
+    {
+      "type": "sceMpeg",
+      "bytes": 4
+    },
+    {
+      "type": "CMS_MOVIE_STREAM",
+      "bytes": 3
+    },
+    {
+      "type": "CMS_MOVIE_STREAM",
+      "bytes": 4
+    },
+    {
+      "type": "PHYSICS_JNT",
+      "bytes": 4
+    },
+    {
+      "type": "classACT_ATR",
+      "bytes": 12
+    },
+    {
+      "type": "classADJ_SCR_CYLINDER",
+      "bytes": 8
+    },
+    {
+      "type": "classADJ_SCR_CYLINDER",
+      "bytes": 8
+    },
+    {
+      "type": "classADJ_SCR_LINE",
+      "bytes": 8
+    },
+    {
+      "type": "classADJ_SCR_LINE",
+      "bytes": 15
+    },
+    {
+      "type": "classADJ_SCR_LINE",
+      "bytes": 12
+    },
+    {
+      "type": "classANM_SPR",
+      "bytes": 2
+    },
+    {
+      "type": "ANM_WORK",
+      "bytes": 2
+    },
+    {
+      "type": "classAVOID_OBJ_MAN",
+      "bytes": 8
+    },
+    {
+      "type": "classBRIEFING_MEMO",
+      "bytes": 3
+    },
+    {
+      "type": "classCAMERA_CTRL",
+      "bytes": 2
+    },
+    {
+      "type": "classCAMERA_CTRL",
+      "bytes": 12
+    },
+    {
+      "type": "classCAMERA_CTRL",
+      "bytes": 2
+    },
+    {
+      "type": "classCAMERA_CTRL",
+      "bytes": 12
+    },
+    {
+      "type": "classWORK_CORE",
+      "bytes": 4
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "bytes": 12
+    },
+    {
+      "type": "classMODEL_BASE",
+      "bytes": 8
+    },
+    {
+      "type": "classMODEL_BASE",
+      "bytes": 12
+    },
+    {
+      "type": "classMODEL_BASE",
+      "bytes": 12
+    },
+    {
+      "type": "classMODEL_BASE",
+      "bytes": 16
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "bytes": 8
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "bytes": 12
+    },
+    {
+      "type": "classADJ_OBJ",
+      "bytes": 2
+    },
+    {
+      "type": "classADJ_OBJ",
+      "bytes": 12
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "bytes": 8
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "bytes": 4
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "bytes": 12
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 2
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 8
+    },
+    {
+      "type": "classLOCKON",
+      "bytes": 3
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 4
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 2
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 1
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 12
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 1
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 4
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 4
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 2
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 8
+    },
+    {
+      "type": "classCHARACTER",
+      "bytes": 1
+    },
+    {
+      "type": "classITEM_DISP",
+      "bytes": 2
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 2
+    },
+    {
+      "type": "classGAUGE",
+      "bytes": 2
+    },
+    {
+      "type": "classGAUGE",
+      "bytes": 3
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 3
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 1
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 1
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 2
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 3
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 2
+    },
+    {
+      "type": "classCOCKPIT",
+      "bytes": 9
+    },
+    {
+      "type": "classCTRL",
+      "bytes": 8
+    },
+    {
+      "type": "classEMNPC_CORE",
+      "bytes": 4
+    },
+    {
+      "type": "classEMNPC_CORE",
+      "bytes": 12
+    },
+    {
+      "type": "classEMNPC_CORE",
+      "bytes": 12
+    },
+    {
+      "type": "classEMNPC_CORE",
+      "bytes": 8
+    },
+    {
+      "type": "EM_FOOT_EFC_WORK",
+      "bytes": 8
+    },
+    {
+      "type": "classEMNPC_EX",
+      "bytes": 8
+    },
+    {
+      "type": "classWORLD_UNIT",
+      "bytes": 8
+    },
+    {
+      "type": "classWORLD_UNIT",
+      "bytes": 10
+    },
+    {
+      "type": "classWORLD_UNIT",
+      "bytes": 8
+    },
+    {
+      "type": "classEM_CONTROLLER",
+      "bytes": 2
+    },
+    {
+      "type": "classEM_CONTROLLER",
+      "bytes": 12
+    },
+    {
+      "type": "classEM_CONTROLLER",
+      "bytes": 8
+    },
+    {
+      "type": "classEM_CONTROLLER",
+      "bytes": 8
+    },
+    {
+      "type": "classEM_CONTROLLER",
+      "bytes": 8
+    },
+    {
+      "type": "classEM_CONTROLLER",
+      "bytes": 12
+    },
+    {
+      "type": "classEMNPC_UNIT",
+      "bytes": 8
+    },
+    {
+      "type": "classEMNPC_UNIT",
+      "bytes": 4
+    },
+    {
+      "type": "classEMNPC_UNIT",
+      "bytes": 4
+    },
+    {
+      "type": "classENEMY_MAN",
+      "bytes": 3
+    },
+    {
+      "type": "classENEMY_MAN",
+      "bytes": 8
+    },
+    {
+      "type": "classENEMY_MAN",
+      "bytes": 8
+    },
+    {
+      "type": "classEVENT",
+      "bytes": 1
+    },
+    {
+      "type": "classEVENT",
+      "bytes": 2
+    },
+    {
+      "type": "classEVENT",
+      "bytes": 2
+    },
+    {
+      "type": "classEVENT",
+      "bytes": 1
+    },
+    {
+      "type": "classEVENT",
+      "bytes": 1
+    },
+    {
+      "type": "classFADE_TASK",
+      "bytes": 1
+    },
+    {
+      "type": "FREE_MAN_STACK",
+      "bytes": 2
+    },
+    {
+      "type": "classFREE_MAN",
+      "bytes": 2
+    },
+    {
+      "type": "classMODEL_SCR",
+      "bytes": 8
+    },
+    {
+      "type": "classMOTION_BASE",
+      "bytes": 16
+    },
+    {
+      "type": "classMOTION_BASE",
+      "bytes": 3
+    },
+    {
+      "type": "classMOTION_BASE",
+      "bytes": 8
+    },
+    {
+      "type": "classOM",
+      "bytes": 2
+    },
+    {
+      "type": "classOM",
+      "bytes": 8
+    },
+    {
+      "type": "classOM",
+      "bytes": 16
+    },
+    {
+      "type": "classPLAYER",
+      "bytes": 12
+    },
+    {
+      "type": "classPLAYER",
+      "bytes": 2
+    },
+    {
+      "type": "classPLAYER",
+      "bytes": 12
+    },
+    {
+      "type": "classPLAYER",
+      "bytes": 12
+    },
+    {
+      "type": "classPLAYER",
+      "bytes": 8
+    },
+    {
+      "type": "classRACE_ROUTE",
+      "bytes": 8
+    },
+    {
+      "type": "_RACE_RECORD_POS_NODE",
+      "bytes": 12
+    },
+    {
+      "type": "classRIGIDBODY",
+      "bytes": 12
+    },
+    {
+      "type": "classRIGIDBODY",
+      "bytes": 8
+    },
+    {
+      "type": "classSALVO_CHECK",
+      "bytes": 4
+    },
+    {
+      "type": "classSCREEN_EFFECT",
+      "bytes": 12
+    },
+    {
+      "type": "classSCREEN_EFFECT",
+      "bytes": 1
+    },
+    {
+      "type": "classSCREEN_EFFECT",
+      "bytes": 2
+    },
+    {
+      "type": "SHADOW_PANEL_DEFINE",
+      "bytes": 2
+    },
+    {
+      "type": "SHADOW_CTRL_WORK",
+      "bytes": 4
+    },
+    {
+      "type": "classSHOP",
+      "bytes": 2
+    },
+    {
+      "type": "SEREQ_ENTRY",
+      "bytes": 3
+    },
+    {
+      "type": "VCH_MANAGER",
+      "bytes": 5
+    },
+    {
+      "type": "classSNDDRV",
+      "bytes": 3
+    },
+    {
+      "type": "classSNDDRV",
+      "bytes": 28
+    },
+    {
+      "type": "TASK_WORK",
+      "bytes": 2
+    },
+    {
+      "type": "classTEX_HANDLE",
+      "bytes": 1
+    },
+    {
+      "type": "FRAME_INFO",
+      "bytes": 8
+    },
+    {
+      "type": "classVRAM",
+      "bytes": 8
+    },
+    {
+      "type": "classVRAM",
+      "bytes": 12
+    },
+    {
+      "type": "WATER_PARAM",
+      "bytes": 4
+    },
+    {
+      "type": "classWATER_SURFACE",
+      "bytes": 8
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 1
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 2
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 8
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 2
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 12
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 2
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 4
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 12
+    },
+    {
+      "type": "classWEAPON",
+      "bytes": 12
+    },
+    {
+      "type": "classWEAPON_SUPPLY",
+      "bytes": 2
+    },
+    {
+      "type": "classWORK_MAN",
+      "bytes": 3
+    },
+    {
+      "type": "classWP_CHANGE",
+      "bytes": 3
+    },
+    {
+      "type": "WPCHG_EQUIP_LIST",
+      "bytes": 2
+    }
+  ],
+  "overlaps": [
+    {
+      "type": "EMC_THREAD_WORK",
+      "member": "function_id",
+      "offset": 112,
+      "cursor": 144
+    },
+    {
+      "type": "EMC_THREAD_WORK",
+      "member": "table_id",
+      "offset": 112,
+      "cursor": 144
+    },
+    {
+      "type": "EMC_THREAD_WORK",
+      "member": "flow_status",
+      "offset": 176,
+      "cursor": 177
+    },
+    {
+      "type": "EMC_THREAD_WORK",
+      "member": "flow_rno",
+      "offset": 176,
+      "cursor": 177
+    },
+    {
+      "type": "MD_PARTS_WORK",
+      "member": "dummy",
+      "offset": 24,
+      "cursor": 28
+    },
+    {
+      "type": "QWORD",
+      "member": "I32",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "QWORD",
+      "member": "I16",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "QWORD",
+      "member": "I8",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "QWORD",
+      "member": "S64",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "QWORD",
+      "member": "S32",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "QWORD",
+      "member": "S16",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "QWORD",
+      "member": "S8",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "QWORD",
+      "member": "F32",
+      "offset": 0,
+      "cursor": 16
+    },
+    {
+      "type": "PHYSICS_JNT",
+      "member": "work_offset",
+      "offset": 12,
+      "cursor": 16
+    },
+    {
+      "type": "classMODEL_BASE",
+      "member": "mNull_mat",
+      "offset": 16,
+      "cursor": 64
+    },
+    {
+      "type": "classMODEL_BASE",
+      "member": "mrPos",
+      "offset": 64,
+      "cursor": 68
+    },
+    {
+      "type": "classMODEL_BASE",
+      "member": "mrOld",
+      "offset": 80,
+      "cursor": 84
+    },
+    {
+      "type": "classMODEL_BASE",
+      "member": "mrDir",
+      "offset": 96,
+      "cursor": 98
+    },
+    {
+      "type": "classMODEL_BASE",
+      "member": "mParts_scissor_on",
+      "offset": 288,
+      "cursor": 292
+    },
+    {
+      "type": "classMODEL_BASE",
+      "member": "mpParts_clip",
+      "offset": 304,
+      "cursor": 305
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "member": "mrSpd",
+      "offset": 576,
+      "cursor": 580
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "member": "mrRate",
+      "offset": 592,
+      "cursor": 596
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "member": "mrScale",
+      "offset": 608,
+      "cursor": 612
+    },
+    {
+      "type": "classOBJ_MODEL",
+      "member": "mTimer",
+      "offset": 624,
+      "cursor": 626
+    },
+    {
+      "type": "classEFC_SYS_COMMON",
+      "member": "mWind_spd",
+      "offset": 64,
+      "cursor": 68
+    },
+    {
+      "type": "classEFC_SYS_COMMON",
+      "member": "mWind_add",
+      "offset": 80,
+      "cursor": 84
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mDust_rgba",
+      "offset": 128,
+      "cursor": 129
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mArea_rgba",
+      "offset": 128,
+      "cursor": 129
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mSmoke_rgba",
+      "offset": 132,
+      "cursor": 133
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mWater_rgba",
+      "offset": 136,
+      "cursor": 137
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mMud_rgba",
+      "offset": 140,
+      "cursor": 141
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mTahara_reserved32_0",
+      "offset": 160,
+      "cursor": 161
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mDevelop_param",
+      "offset": 160,
+      "cursor": 161
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mTahara_reserved32_1",
+      "offset": 164,
+      "cursor": 165
+    },
+    {
+      "type": "classEFC_SYS",
+      "member": "mTahara_reserved32_2",
+      "offset": 168,
+      "cursor": 169
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mRgba",
+      "offset": 32,
+      "cursor": 33
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mRadius_angle",
+      "offset": 36,
+      "cursor": 38
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mRno",
+      "offset": 44,
+      "cursor": 45
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mpConnect0",
+      "offset": 64,
+      "cursor": 68
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mpConnect1",
+      "offset": 68,
+      "cursor": 72
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mDir",
+      "offset": 72,
+      "cursor": 74
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mPos",
+      "offset": 80,
+      "cursor": 84
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mPos_old",
+      "offset": 96,
+      "cursor": 100
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mSpd",
+      "offset": 112,
+      "cursor": 116
+    },
+    {
+      "type": "classEFFECT",
+      "member": "mAdd",
+      "offset": 128,
+      "cursor": 132
+    },
+    {
+      "type": "classEMNPC_CORE",
+      "member": "mpOwn_func_tbl",
+      "offset": 1684,
+      "cursor": 1688
+    },
+    {
+      "type": "classEM_CTRLCODE",
+      "member": "mFree_reg_f",
+      "offset": 1508,
+      "cursor": 1572
+    },
+    {
+      "type": "classEM_CTRLCODE",
+      "member": "mTask_rno",
+      "offset": 1584,
+      "cursor": 1585
+    },
+    {
+      "type": "EMC_TASK_PARAM",
+      "member": "mLockon_dst_arg",
+      "offset": 8,
+      "cursor": 12
+    },
+    {
+      "type": "EMC_TASK_PARAM",
+      "member": "mMove_dst_arg",
+      "offset": 24,
+      "cursor": 28
+    },
+    {
+      "type": "EMC_TASK_PARAM",
+      "member": "mTurn_end_term_arg",
+      "offset": 44,
+      "cursor": 48
+    },
+    {
+      "type": "EMC_TASK_PARAM",
+      "member": "mAction_type_arg",
+      "offset": 60,
+      "cursor": 64
+    },
+    {
+      "type": "EMC_TASK_DESTINATION",
+      "member": "pos",
+      "offset": 0,
+      "cursor": 4
+    },
+    {
+      "type": "classEM_CTRLCODE_MAN",
+      "member": "mpEmc_info",
+      "offset": 0,
+      "cursor": 4
+    },
+    {
+      "type": "classEM_CTRLCODE_MAN",
+      "member": "mpEmc_info_last",
+      "offset": 8,
+      "cursor": 12
+    },
+    {
+      "type": "SALVO_POINT_QUE",
+      "member": "ratio",
+      "offset": 4,
+      "cursor": 8
+    },
+    {
+      "type": "SLOT_MANAGER",
+      "member": "Bgm",
+      "offset": 0,
+      "cursor": 4
+    },
+    {
+      "type": "sceGifTag",
+      "member": "EOP",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGifTag",
+      "member": "pad16",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGifTag",
+      "member": "id",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGifTag",
+      "member": "PRE",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGifTag",
+      "member": "PRIM",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGifTag",
+      "member": "FLG",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGifTag",
+      "member": "NREG",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS1",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS2",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS3",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS4",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS5",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS6",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS7",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS8",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS9",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS10",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS11",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS12",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS13",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS14",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGifTag",
+      "member": "REGS15",
+      "offset": 8,
+      "cursor": 16
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "pad14",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "SBW",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "pad22",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "SPSM",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "pad30",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "DBP",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "pad46",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "DBW",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "pad54",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "DPSM",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsBitbltbuf",
+      "member": "pad62",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "pad11",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "SSAY",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "pad27",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "DSAX",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "pad43",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "DSAY",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "DIR",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxpos",
+      "member": "pad61",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxreg",
+      "member": "pad12",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxreg",
+      "member": "RRH",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxreg",
+      "member": "pad44",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "sceGsTrxdir",
+      "member": "pad02",
+      "offset": 0,
+      "cursor": 8
+    },
+    {
+      "type": "classWIND",
+      "member": "mSpd",
+      "offset": 0,
+      "cursor": 4
+    },
+    {
+      "type": "classWIND",
+      "member": "mAdd",
+      "offset": 16,
+      "cursor": 20
+    }
+  ],
+  "conflicts": [],
+  "unsupported": [
+    "QWORD.I128: unknown fundamental type code 0xa510",
+    "QWORD.S128: unknown fundamental type code 0xa510",
+    "PHYSICS_JNT.collision_type: enumeration record 0x1c69b cannot be emitted; the retail binary was scanned and carries no DW_TAG_enumeration_type records with a name, so this path is unreachable in practice",
+    "SHADOW_CTRL_WORK.type: enumeration record 0x99c94 cannot be emitted; the retail binary was scanned and carries no DW_TAG_enumeration_type records with a name, so this path is unreachable in practice",
+    "WATER_PARAM.type: enumeration record 0x5c242 cannot be emitted; the retail binary was scanned and carries no DW_TAG_enumeration_type records with a name, so this path is unreachable in practice"
+  ],
+  "bases_skipped": [],
+  "other_children": []
+}

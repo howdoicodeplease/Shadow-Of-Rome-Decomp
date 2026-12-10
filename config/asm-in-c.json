@@ -1,0 +1,4 @@
+{
+ "note": "Registered before 2026-12-05 with inline asm outside vu0.h; kept registered, counted as C with inline asm. No additions. Clear_mem 0x1d72c0 moved to __I_nop() clean C on 2026-12-10 (user approval).",
+ "addresses": []
+}

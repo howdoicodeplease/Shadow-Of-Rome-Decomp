@@ -1,0 +1,77 @@
+// Recovered from com_attack.cpp: Com_attack_shield_tackle at 0x1e02c0, 332 bytes.
+// sceVu0CopyVector for both camera points
+
+// Recovered from com_attack.cpp: Com_attack_shield_tackle at 0x1e02c0, 332 bytes.
+// Shield tackle: state 0 sets condition bit 31, initialises the attack and
+// plays motion 2809/64; state 1 returns 1 when the motion ends.  Otherwise the
+// attack parameters are applied and, unless both fighters have a group, the
+// 1-on-1 aux camera frames the attacker and its target.
+
+#ifndef RECOVERED_COM_ATTACK_SHIELD_TACKLE_CPP
+#define RECOVERED_COM_ATTACK_SHIELD_TACKLE_CPP
+
+#include "include/vu0.h"
+
+class classCAMERA_CTRL;
+class classMOTION_SPLINE {
+public:
+    virtual void v0();
+    virtual int v1(int no);
+    virtual void frame_add_set(int frame, int blend);
+};
+
+class classCHARACTER {
+public:
+    unsigned char _pad_0[1];
+    unsigned char mGroup; // +0x1
+    unsigned char _pad_2[30];
+    unsigned long mCondition; // +0x20
+    unsigned char _pad_28[104];
+    float mPos[4] __attribute__((aligned(16))); // +0x90
+    unsigned char _pad_a0[380];
+    classMOTION_SPLINE *mpMotion_spline; // +0x21c
+    unsigned char _pad_220[756];
+    classCHARACTER *mpTarget; // +0x514
+    unsigned char _pad_518[268];
+    signed char mCom_attack_rno0; // +0x624
+    unsigned char _pad_625[39];
+    signed char mCom_attack_combo_count; // +0x64c
+};
+
+extern char DAT_00523230[];
+
+extern "C" void com_attack_param_init(classCHARACTER *, int, int);
+extern "C" void com_wep_ex_motion_set(classCHARACTER *, int, int);
+extern "C" void com_attack_param_set(classCHARACTER *);
+extern "C" int set_1on1_aux_camera(classCAMERA_CTRL *, float *, float *, float, float, short, short, unsigned char);
+
+int Com_attack_shield_tackle(classCHARACTER *pCom)
+{
+    classCHARACTER *pTgt = pCom->mpTarget;
+
+    switch (pCom->mCom_attack_rno0) {
+    case 0:
+        pCom->mCondition |= 0x80000000UL;
+        com_attack_param_init(pCom, 2, 8);
+        com_wep_ex_motion_set(pCom, 1, 0);
+        pCom->mpMotion_spline->frame_add_set(2809, 64);
+        pCom->mCom_attack_combo_count = -1;
+        pCom->mCom_attack_rno0++;
+        break;
+    case 1:
+        if (pCom->mpMotion_spline->v1(0) != 0)
+            return 1;
+        break;
+    }
+    com_attack_param_set(pCom);
+    if (pCom->mGroup == 0 || pTgt->mGroup == 0) {
+        sceVu0FVECTOR pos0;
+        sceVu0FVECTOR pos1;
+        sceVu0CopyVector(pos0, pCom->mPos);
+        sceVu0CopyVector(pos1, pTgt->mPos);
+        set_1on1_aux_camera((classCAMERA_CTRL *)DAT_00523230, pos0, pos1, 0.5f, 0.5f, 0, 0x800, 52);
+    }
+    return 0;
+}
+
+#endif

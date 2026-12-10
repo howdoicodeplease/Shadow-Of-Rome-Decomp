@@ -1,0 +1,4 @@
+{
+ "comment": "Registered functions whose code matches but whose pinned .data/.rodata differs from retail (tools/data_audit.py). Empty since gate 198: the 10 found on 2026-12-07 were fixed. Do not add entries.",
+ "functions": []
+}

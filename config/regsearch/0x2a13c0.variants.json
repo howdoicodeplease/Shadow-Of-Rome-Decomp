@@ -1,0 +1,78 @@
+[
+  {
+    "name": "table-pointer",
+    "edits": [
+      [
+        "s->tt[nblock] = (UInt32)uc;",
+        "((UInt32 *)s->tt)[nblock] = (UInt32)uc;"
+      ]
+    ]
+  },
+  {
+    "name": "table-shift",
+    "edits": [
+      [
+        "s->tt[nblock] = (UInt32)uc;",
+        "*(UInt32 *)((UInt32)s->tt + ((UInt32)nblock << 2)) = (UInt32)uc;"
+      ]
+    ]
+  },
+  {
+    "name": "no-first-hint",
+    "edits": [
+      [
+        "asm(\"\" : : \"r\"(first));\n",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "no-offset-hint",
+    "edits": [
+      [
+        "asm(\"addiu %0,%0,0\" : : \"r\"(offset));\n",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "inline-gt",
+    "edits": [
+      [
+        "                  bool first = nn < 4;\n                  asm(\"\" : : \"r\"(first));\n",
+        ""
+      ],
+      [
+        "if (!first) do",
+        "if (nn > 3) do"
+      ]
+    ]
+  },
+  {
+    "name": "hint-nn",
+    "edits": [
+      [
+        "asm(\"\" : : \"r\"(first));",
+        "asm(\"\" : : \"r\"(first), \"r\"(nn));"
+      ]
+    ]
+  },
+  {
+    "name": "hint-offset",
+    "edits": [
+      [
+        "asm(\"\" : : \"r\"(first));",
+        "asm(\"\" : : \"r\"(first), \"r\"(offset));"
+      ]
+    ]
+  },
+  {
+    "name": "first-int",
+    "edits": [
+      [
+        "bool first = nn < 4;",
+        "int first = nn < 4;"
+      ]
+    ]
+  }
+]

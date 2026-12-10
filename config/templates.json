@@ -1,0 +1,64 @@
+{
+  "templates": [
+    {
+      "id": "copy16_lq_sq",
+      "description": "16-byte lq/sq data copy; retail often materialises the destination with addiu",
+      "match": {"has_lq_data": true, "has_sq_data": true},
+      "blocked": true
+    },
+    {
+      "id": "cop2",
+      "description": "COP2 / VU0 macro code",
+      "match": {"has_cop2": true},
+      "blocked": true
+    },
+    {
+      "id": "gp_dispatcher",
+      "description": "GP-relative function-pointer dispatch / indirect tail jump",
+      "match": {"has_tail": true, "min_gp_refs": 1},
+      "blocked": true
+    },
+    {
+      "id": "tail_call",
+      "description": "Indirect tail call through a register",
+      "match": {"has_tail": true}
+    },
+    {
+      "id": "fpu_accum",
+      "description": "FPU accumulator chain (mula/madda/madd style)",
+      "match": {"has_fpu_accum": true}
+    },
+    {
+      "id": "fpu_math",
+      "description": "COP1 floating-point math sequence",
+      "match": {"min_fpu": 4}
+    },
+    {
+      "id": "emc_env_state",
+      "description": "Emc_env state byte at 0x63c and env pointer at 0x640",
+      "match": {"unit": "emc_env_func.cpp", "offsets_any": ["0x63c"]}
+    },
+    {
+      "id": "emf3_work",
+      "description": "EMF3 work block referenced through 0x9a0 / 0x9b4..0x9b7",
+      "match": {"offsets_any": ["0x9a0", "0x9b4", "0x9b5", "0x9b6", "0x9b7"]}
+    },
+    {
+      "id": "gp_table_lookup",
+      "description": "GP-relative byte table lookup, usually a leaf",
+      "match": {"min_gp_refs": 1, "max_calls": 0, "size_max": 160}
+    },
+    {
+      "id": "state_leaf",
+      "description": "Leaf state machine with byte state and stores",
+      "match": {"max_calls": 0, "min_branches": 3, "max_branches": 8,
+                "size_max": 128, "min_stores": 2}
+    },
+    {
+      "id": "wide_init",
+      "description": "Wide field-initialisation loop",
+      "match": {"min_stores": 8, "size_min": 64, "size_max": 512,
+                "max_calls": 0, "max_branches": 4}
+    }
+  ]
+}

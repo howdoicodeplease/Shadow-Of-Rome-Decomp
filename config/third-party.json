@@ -1,0 +1,42 @@
+{
+ "note": "Documented exceptions: functions that are complete but can never be clean C. Either third-party library code built with a compiler we do not have, or game code whose original source contains hand-written assembly. Counted as done with a caveat (saeid, 2026-12-07 and 2026-12-10), reported separately from clean C; the build is unchanged (each stays in its verified assembly range). Each entry needs saeid's OK and a paragraph under Exceptions in README.md.",
+ "functions": [
+  {
+   "address": "0x2a13c0",
+   "size": 9568,
+   "symbol": "decompress",
+   "library": "bzip2 (BZ2_decompress)",
+   "source": "third_party/bzip2/2a13c0_decompress.cpp",
+   "diff_words": 15,
+   "reason": "Built with a compiler version we do not have: retail hoists loop-invariant bases with addiu 0 / base-first addu that none of our 24 compilers emit. The best draft is 15 words off and still has one asm(\"nop\")."
+  },
+  {
+   "address": "0x221360",
+   "size": 404,
+   "symbol": "shape_move_parts",
+   "library": "game code, original hand-written assembly",
+   "reason": "The two inner loops are hand-written VU0 assembly in the original source: `addi` instructions (the compiler only emits `addiu`), lqc2/sqc2 and VU0 macro ops, nop-padded loop tails and registers t9/s2 used outside the compiler's allocation order. Kept as its verified assembly range by design (saeid, 2026-12-10)."
+  },
+  {
+   "address": "0x305530",
+   "size": 1028,
+   "symbol": "classWATER_SURFACE::move",
+   "library": "game code, original hand-written assembly",
+   "reason": "The two wave loops are hand-written VU0 assembly in the original source: 13 `addi` and 2 `add` instructions (the compiler only emits `addiu`/`addu`), `bne zero,a0` with the operands in hand-written order, 16 lqc2/sqc2 and 32 VU0 macro ops including four `vnop`, nop-padded loop tails and registers t1-t7 used outside the compiler's allocation order. Kept as its verified assembly range by design, same rule as shape_move_parts (saeid, 2026-12-10)."
+  },
+  {
+   "address": "0x100008",
+   "size": 528,
+   "symbol": "_start",
+   "library": "crt0 startup stub, assembly in every PS2 program",
+   "reason": "Program entry point from the SDK's crt0.s: clears every register with MMI instructions, makes the set-up syscalls and calls main. It never had C source. Kept as its verified assembly range (saeid, 2026-12-10)."
+  },
+  {
+   "address": "0x100220",
+   "size": 8,
+   "symbol": "_root",
+   "library": "crt0 startup stub, assembly in every PS2 program",
+   "reason": "`li v1,0x23; syscall` from the SDK's crt0.s: a bare syscall with no prologue or return, which C cannot produce. Kept as its verified assembly range (saeid, 2026-12-10)."
+  }
+ ]
+}

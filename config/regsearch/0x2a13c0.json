@@ -1,0 +1,24 @@
+{
+  "address": "0x2a13c0",
+  "symbol": "decompress__FP6DState",
+  "size": 9568,
+  "source": "decomp/build/source-sweep-full/known-results-pinned/0x2a13c0/best.cpp",
+  "include": "decomp/build/source-sweep-full/known-drafts",
+  "compiler": "mwcps2-3.0.1-020123",
+  "opt": "-O3",
+  "extra_flags": [
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "makeMaps_d__FP6DState=0x2a1370",
+    "hbCreateDecodeTables__FPiPiPiPUciii=0x2a3920",
+    "indexsintoF__FiPi=0x2a08d0",
+    "retail_random=0x126fe8"
+  ],
+  "auto": "none",
+  "variants": "decomp/config/regsearch/0x2a13c0.variants.json"
+}

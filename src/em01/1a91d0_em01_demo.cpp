@@ -1,0 +1,90 @@
+// em01_demo  0x1a91d0  (404 bytes)  from em01.cpp
+// Demon-state leaf with a weapon-blow prelude: when 0x4ca is set and the right
+// weapon exists, is in state 2 and has bit 0x00800000 in its 64-bit equip flag,
+// weapon_blow_set(p, 0, 0) runs and the flag clears.  Then the same 0x55f854
+// dispatch as em02_demo, with case 2 picking motion 0xa2a when the flag is set
+// and 0x10000aca otherwise.
+//
+// The equip mask is 0x00800000 (retail `lui v0,0x80`), not 0x80000000, which
+// materialises as `li v0,0x8000; dsll v0,0x10` and shifts the function.
+
+class classMOTION {
+public:
+    virtual void v0();
+    virtual int v1(int);
+    virtual void v4(int, int);
+};
+
+class classWEAPON {
+public:
+    char pad0[0x397];
+    signed char m397;
+    char pad1[0x4e8 - 0x398];
+    unsigned long mWep_equip_flag;
+};
+
+class classEMNPC_EX {
+public:
+    char pad0[0x16];
+    unsigned char m16;
+    char pad1[0x21c - 0x17];
+    classMOTION *m21c;
+    char pad2[0x450 - 0x220];
+    unsigned char m450;
+    char pad3[0x4ca - 0x451];
+    signed char m4ca;
+    char pad4[0x51c - 0x4cb];
+    classWEAPON *mpWep;
+};
+
+extern "C" void Human_damage_set_prepare__FP13classEMNPC_EX(void *);
+extern "C" void Human_motion_set__FP13classEMNPC_EXUiUiUi(void *, unsigned int,
+                                                          unsigned int, unsigned int);
+extern "C" void com_wep_ex_motion_set__14classCHARACTERFii(void *, int, int);
+extern "C" void weapon_blow_set__14classCHARACTERFii(void *, int, int);
+extern unsigned char DAT_0055f854;
+extern signed char DAT_0055f856;
+
+void em01_demo(classEMNPC_EX *p)
+{
+    switch (p->m16) {
+    case 0:
+        Human_damage_set_prepare__FP13classEMNPC_EX(p);
+        if (p->m4ca != 0) {
+            classWEAPON *pWep_rh = p->mpWep;
+            if (pWep_rh != 0 && pWep_rh->m397 == 2 &&
+                (pWep_rh->mWep_equip_flag & 0x800000UL) != 0) {
+                weapon_blow_set__14classCHARACTERFii(p, 0, 0);
+                p->m4ca = 0;
+            }
+        }
+        switch (DAT_0055f854 & 0x7f) {
+        case 2:
+            {
+                int flag;
+                if (p->m450 == 1) {
+                    flag = (DAT_0055f856 <= 0);
+                }
+                else {
+                    flag = (DAT_0055f856 > 0);
+                }
+                com_wep_ex_motion_set__14classCHARACTERFii(p, 0, 0);
+                if (flag) {
+                    p->m21c->v4(0xa2a, 64);
+                }
+                else {
+                    p->m21c->v4((0x1000 << 16) | 0xaca, 64);
+                }
+            }
+            break;
+        case 3:
+            Human_motion_set__FP13classEMNPC_EXUiUiUi(p, 10, 10, 80);
+            break;
+        default:
+            Human_motion_set__FP13classEMNPC_EXUiUiUi(p, 10, 10, 80);
+            break;
+        }
+        p->m16 = p->m16 + 1;
+        break;
+    }
+}

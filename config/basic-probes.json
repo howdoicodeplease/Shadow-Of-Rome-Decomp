@@ -1,0 +1,54 @@
+{
+  "original": "../build/probe-reference.elf",
+  "sha256": "79cc7c82b0a6fd13086e07547ff6c7d99f98fa1e0191eeeeba6a255e688a7ff7",
+  "functions": [
+    {
+      "address": "0x100000",
+      "size": 12,
+      "symbol": "probe_value",
+      "variants": [
+        {
+          "source": "../probes/probe.c",
+          "command": [
+            "python", "-B", "../probes/build_probe.py",
+            "../build/toolchains/3.0-011126/mwccps2.exe",
+            "../build/toolchains/ps2dev/ee/bin/mips64r5900el-ps2-elf-ld.bfd.exe",
+            "{source}", "{output}", "--opt=-O3"
+          ],
+          "inputs": [
+            "../probes/build_probe.py",
+            "../build/toolchains/3.0-011126/mwccps2.exe",
+            "../build/toolchains/3.0-011126/LMGR326B.dll",
+            "../build/toolchains/ps2dev/ee/bin/mips64r5900el-ps2-elf-ld.bfd.exe",
+            "../build/toolchains/ps2dev/ee/bin/libgcc_s_dw2-1.dll",
+            "../build/toolchains/ps2dev/ee/bin/libzstd.dll"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x100010",
+      "size": 8,
+      "symbol": "probe_store",
+      "variants": [
+        {
+          "source": "../probes/probe.c",
+          "command": [
+            "python", "-B", "../probes/build_probe.py",
+            "../build/toolchains/3.0-011126/mwccps2.exe",
+            "../build/toolchains/ps2dev/ee/bin/mips64r5900el-ps2-elf-ld.bfd.exe",
+            "{source}", "{output}", "--opt=-O3"
+          ],
+          "inputs": [
+            "../probes/build_probe.py",
+            "../build/toolchains/3.0-011126/mwccps2.exe",
+            "../build/toolchains/3.0-011126/LMGR326B.dll",
+            "../build/toolchains/ps2dev/ee/bin/mips64r5900el-ps2-elf-ld.bfd.exe",
+            "../build/toolchains/ps2dev/ee/bin/libgcc_s_dw2-1.dll",
+            "../build/toolchains/ps2dev/ee/bin/libzstd.dll"
+          ]
+        }
+      ]
+    }
+  ]
+}

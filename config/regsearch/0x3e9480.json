@@ -1,0 +1,20 @@
+{
+  "address": "0x3e9480",
+  "symbol": "efc2200_hot_plate_init__10classEFC22FP9classCTRL",
+  "size": 268,
+  "source": "decomp/build/near-miss-vu0/3e9480.cpp",
+  "compiler": "3.0b38-030307",
+  "opt": "-O3",
+  "extra_flags": [
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "Calc_vector_direction=0x1323e0",
+    "DAT_004ec270=0x4ec270"
+  ],
+  "auto": "all"
+}

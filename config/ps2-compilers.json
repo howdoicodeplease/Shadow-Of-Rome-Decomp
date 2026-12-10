@@ -1,0 +1,89 @@
+{
+  "source": "decompme/compilers PS2 mwcps2 archive (21 assets)",
+  "compilers": [
+    {
+      "local": "2.4-001213",
+      "asset": "mwcps2-2.4-001213.tar.gz"
+    },
+    {
+      "local": "3.0-011126",
+      "asset": "mwcps2-3.0-011126.tar.gz"
+    },
+    {
+      "local": "3.0.1b119-040914",
+      "asset": "mwcps2-3.0.1b119-040914.tar.gz"
+    },
+    {
+      "local": "3.0b38-030307",
+      "asset": "mwcps2-3.0b38-030307.tar.gz"
+    },
+    {
+      "local": "mwcps2-2.3.3-000906",
+      "asset": "mwcps2-2.3.3-000906.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1-020123",
+      "asset": "mwcps2-3.0.1-020123.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b103-040528",
+      "asset": "mwcps2-3.0.1b103-040528.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b145-050209",
+      "asset": "mwcps2-3.0.1b145-050209.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b151-050317",
+      "asset": "mwcps2-3.0.1b151-050317.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b198-051011",
+      "asset": "mwcps2-3.0.1b198-051011.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b205-051227",
+      "asset": "mwcps2-3.0.1b205-051227.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b210-060308",
+      "asset": "mwcps2-3.0.1b210-060308.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b44-030325",
+      "asset": "mwcps2-3.0.1b44-030325.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b51-030512",
+      "asset": "mwcps2-3.0.1b51-030512.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b74-030811",
+      "asset": "mwcps2-3.0.1b74-030811.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b75-030916",
+      "asset": "mwcps2-3.0.1b75-030916.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b87-031208",
+      "asset": "mwcps2-3.0.1b87-031208.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.1b95-040309",
+      "asset": "mwcps2-3.0.1b95-040309.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0.3-020716",
+      "asset": "mwcps2-3.0.3-020716.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0b50-030527",
+      "asset": "mwcps2-3.0b50-030527.tar.gz"
+    },
+    {
+      "local": "mwcps2-3.0b52-030722",
+      "asset": "mwcps2-3.0b52-030722.tar.gz"
+    }
+  ]
+}

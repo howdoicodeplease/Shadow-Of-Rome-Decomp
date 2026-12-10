@@ -1,0 +1,79 @@
+{
+ "issues": [
+  {
+   "id": "flexlm-runtime-dll-modified",
+   "status": "open",
+   "summary": "The toolchain folders that compile (decompme, 2.4-001213, 3.0-011126, 3.0b38, 3.0.3) all contain a 653,419-byte LMGR326B.dll (sha256 prefix cf78f32244ad), while the vendor original is 306,688 bytes (prefix bd9415ab11f4), preserved in decompme as LMGR326B.DLL.orig. The 3.0.1b145+ folders still ship the original and therefore fail the FLEXlm check. The 653 KB runtime is evidently modified, which is why those earlier builds run without a licence file. This is a licensing matter, not a compiler-version finding: the codegen results from those builds remain valid, but the runtime should not be described as licensed."
+  },
+  {
+   "id": "flexlm-mwcps2-2.4",
+   "status": "open",
+   "summary": "All 23 mwccps2 folders under build/toolchains now compile a probe, including the 2005 3.0.1b145/b151/b198/b205/b210 builds that previously hung on the FLEXlm feature Win32_Plugins_MIPS_PS2. The earlier hangs were transient or environment-dependent; no license file was added by this project. The 2.4-001213 build remains an Engineering Build 0017, not the retail compiler."
+  },
+  {
+   "id": "flexlm-mwcps2-3.0b38-and-3.0.1b119",
+   "status": "open",
+   "summary": "Superseded: every available mwccps2 build, including 3.0.1b145 through b210, compiles on this host when retried. The FLEXlm wait is intermittent rather than a per-build block. Codegen still differs: on work_set_common 0x173340, 3.0b38 is exact, while b145/b151 score 44 words, b198/b205/b210 33 words, 3.0.1b119 44, 2.4 46 and 3.0.3 fails to build the source as written."
+  },
+  {
+   "id": "retail-compiler-build-unresolved",
+   "status": "open",
+   "summary": "The retail .comment reads 'MW MIPS C Compiler (2.4.1.01)', but both mwccps2 2.4-001213 and 3.0-011126 emit that exact string, so the comment is generic. Every available compiler was tested: 21 distinct builds x 362 near functions at -O3 and -O4 produced zero exact matches, and 21 builds x 551 failed drafts produced zero new compiling builds. Codegen ranks 3.0/3.0b38 first (exact on known functions), with 2005 3.0.1b builds 33-44 words off, 2.4 46, and 3.0.3 different again. The retail build, or its per-unit flags, remains unidentified; compiler choice is not what blocks the remaining functions."
+  },
+  {
+   "id": "retail-optimisation-flags-unresolved",
+   "status": "open",
+   "summary": "Both -O3 and -O4 reproduce every verified retail function byte for byte, while -O2 leaves the return delay slot empty and fails all of them, so retail runs at level 3 or 4 with scheduling. -O4 additionally implies 'intrinsics' (-opt level=4,intrinsics). Two retail shapes this build cannot reach at any level: `-O0` is the only level that emits the zero-extending `lbu` for an `unsigned char` promotion, yet retail units using `lbu` also show delay-slot scheduling, which -O0 does not do; and four guarded units (status_set 0x1a3db0, counter_guard_reaction_check 0x24cfa0, appeal_ctrl 0x1bb5d0, muteki_ctrl 0x1bb6b0) carry a `nop` between the guarded body and the return that seven different C++ spellings of the same source and every level from -O0 to -O4 fail to produce. Those four match to within that one instruction and are recorded as partial. Whether these are per-unit flag differences or a different compiler build is unresolved."
+  },
+  {
+   "id": "retail-linker-unverified",
+   "status": "open",
+   "summary": "Candidate functions are linked at their retail addresses with GNU ld 2.45.1 using -m elf32lr5900. The retail linker that produced SLES_529.50 is unidentified, so section placement, padding and address-dependent link behaviour outside the compared function bytes are not reproduced."
+  },
+  {
+   "id": "struct-layout-rule-unresolved",
+   "status": "open",
+   "summary": "PRINT_WK is recorded as 4160 bytes although its eleven recorded members end at byte 4139 and the DWARF sibling chain contains no skipped records; classADJ_SCR_MAN needs 16-byte alignment (108 -> 112) and classPRINT is 4176 (confirmed by the next BSS object at Print+4176). mwccps2 3.0 has no command-line or pragma option that reproduces these sizes, so decomp/src/include/class_print.h uses an alignment attribute plus a documented reserved[] pad. Whether the retail build used a different compiler default, a different build, or a source-level declaration is unresolved."
+  },
+  {
+   "id": "no-standard-headers-or-intrinsics",
+   "status": "open",
+   "summary": "The local compiler archive ships no MSL or system headers (MWCIncludes is unset), so recovered sources cannot include standard headers such as <stddef.h>. Functions whose bodies are compiler intrinsics, for example _CpCB_Null at 0x1480e0 which executes sync and ei, cannot be produced from ISO C/C++ without intrinsic headers or inline assembly, both unavailable or forbidden."
+  },
+  {
+   "id": "indirect-tail-call-not-performed",
+   "status": "open",
+   "summary": "68 surveyed leaves dispatch through a gp-relative table and end in a frame-less `jr v0`. mwccps2 3.0 does not reproduce that shape for a call expression: `target(p)` in tail position still emits `addiu sp,-16; sd ra; ...; jalr v0; ld ra; jr ra`. Reproducing retail needs either a compiler build that performs indirect tail-call optimisation (FLEXlm-blocked) or a source construct that jumps without calling. gp addressing itself is understood - a four-byte global compiles to `lw v0,-32752(gp)` while a sixteen-byte table compiles to `lui`/`addiu`, because the eight-byte -sdatathreshold default spills larger objects out of the gp-relative region - but addressing alone does not remove the frame. Recorded so these 68 are reported as unsupported rather than guessed at."
+  },
+  {
+   "id": "mwccps2-3.0-unhandled-exception",
+   "status": "open",
+   "summary": "mwccps2 3.0 terminates with `Unhandled exception: c0000005` instead of a diagnostic on at least one test translation unit that combines an initialised static function-pointer array with a local function pointer initialised by a cast. The crash reproduces with and without -sdatathreshold, while the same compiler run on neighbouring probes is clean, so it is source-specific. The minimal trigger has not been isolated; no recovered source uses that construct."
+  },
+  {
+   "id": "pointer-store-address-operand-order",
+   "status": "open",
+   "summary": "Seven surveyed stores write a pointer through an offset whose only recorded member is a byte array or a byte scalar: the three classCOLOSSEUM table setters at 0x36c6a0, 0x36c6c0 and 0x36c720, plus the byte-array stores in classPRIM_OT::init (0x137980), classPRINT::tex_entry (0x13d040) and classSAVELOAD::icon_adr_set (0x33f330). Retail emits `sll v1,a1,2; addu v1,v1,a0; sw a2,60(v1)`, with the scaled index as the first `addu` operand and the object second. Every spelling tried in mwccps2 3.0-011126 that follows the recorded element type - `*(T**)&array[i]`, `((T**)array)[i]`, `*(T**)(&array[i])` - compiles to `addu v1,a0,v1` and/or folds the trailing constant into the index instead of the displacement, so the word differs. The shapes are reported rather than forced. A field of the pointer type the debug data flattened away, or a compiler build with different address folding, would be needed to express them."
+  },
+  {
+   "id": "compound-guard-body-offset",
+   "status": "open",
+   "summary": "Two surveyed functions with a compound guard place the guarded body one instruction later than mwccps2 3.0 does: at 0x1d1840 `view_camera_clear` retail emits `beqz a1,body; nop; lw v1,916(a0); bne v1,a1,end; nop; nop; body: sw zero,916(a0); end: jr ra`, with the body at the 8-byte-aligned address 0x1d1858 and a nop filler at 0x1d1854, and 0x1d1870 `view_camera_set` shows the same one-nop gap at 0x1d188c. `if (a || b) { store }`, the equivalent `&&` and negated forms, an empty `else`, two separate `if`s, a `goto`, and a `do { ... } while (0)` wrapper all compile the body immediately after the second test's delay slot, at 0x1d1854. Neither -O2, -O3, -O4, -O3 -Op nor -O3 -align inserts the gap. The branch targets themselves and every condition compare match word for word; only the body's placement differs. Both are recorded as unexpressible rather than forced."
+  },
+  {
+   "id": "indexed-member-scheduling",
+   "status": "open",
+   "summary": "Four functions whose source is a plain indexed pointer-member access differ only in instruction order: 0x1583b0 rad_set and 0x1578f0 vertical_size_set compute the element index before loading the pointer member and testing it, 0x32c310 physics_jnt_disable loads the member before computing the index, and 0x32c2a0 get_hit_power keeps the returned pointer in v0 with the index in v1. mwccps2 3.0-011126 with the natural source (`TYPE* p = member; if (p) p[i].f = v;` or `return p[i].f;`) emits the opposite order and the opposite register assignment, at -O3, -O4, -O3 -Op and -O3 -Os alike; the raw-cast spelling differs in the same way. Every instruction is otherwise identical, and the same source shape verifies at 0x221830 set_parts_vu_type, where no branch or return is involved. This is scheduling and register allocation inside one basic block, which points at a compiler build difference rather than a source difference; the retail 2.4 build is FLEXlm-blocked, so the four stay recorded as partial rather than claimed."
+  },
+  {
+   "id": "guarded-value-scheduling",
+   "status": "open",
+   "summary": "Two functions guard an update to the value they return rather than storing anything: 0x131c60 Dir_value_get is `int v = p0 & 0xfff; if (v >= 2049) v -= 4096; return v;` and 0x131c30 Dir_diff_get is the same shape over a difference. Retail puts the compare result in `at`, branches over the update, and leaves the update out of the delay slot (`slti at,v0,2049; bnez at,end; nop; addiu v0,v0,-4096; nop`). mwccps2 3.0-011126 emits the compare into v1 and places the update in the branch delay slot, at -O3 and -O4. Writing the value through the parameter instead of a local (`int Dir_value_get(int value) { value &= 0xfff; ... }`) moves the value to a0 and adds `move` instructions; testing `value & 0x800` instead of `value >= 2049` does the same. Level 3 is the lowest level that schedules at all and the compiler exposes no separate scheduling option, so this is the same intra-block scheduling difference recorded for the indexed-member and compound-guard functions, not a source-shape question. Both are reported with a dedicated skip reason."
+  },
+  {
+   "id": "branch-target-alignment",
+   "status": "open",
+   "summary": "Several otherwise byte-identical functions differ by exactly one `nop`, which in every case puts the branch target on an 8-byte boundary. 0x1d2f90 live_num_entry is the clearest: retail emits `lb; bnez; nop; <8-instruction body>; sb; nop; jr ra; nop` with the `jr` at 0x1d2fc0, while mwccps2 3.0-011126 emits the same 13 instructions with no padding and the `jr` at 0x1d2fbc. The same gap appears at 0x1d3010 set_num_entry, 0x1d1840 view_camera_clear, 0x1d1870 view_camera_set and 0x246e60 helmet_release_set. Compiled at -O2, -O3, -O4, -O3 -Op, -O4 -Op and -O3 -Os the body instructions and register allocation match retail at -O3/-O4 exactly, and only the pad is missing; -O2 and -O3 -Op change the allocation and add a frame. The compiler help exposes no alignment option (`-align` is not a flag and only `-padding` for struct members exists), so the pad is a property of the retail compiler build, not of the source or the flags."
+  }
+ ]
+}

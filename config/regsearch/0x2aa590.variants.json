@@ -1,0 +1,20 @@
+[
+  {
+    "name": "swap-index-operand",
+    "edits": [
+      [
+        "(int)self + (unsigned int)bVar1 * 4 + 0x2c0",
+        "(unsigned int)bVar1 * 4 + (int)self + 0x2c0"
+      ]
+    ]
+  },
+  {
+    "name": "result-local",
+    "edits": [
+      [
+        "    return 1;",
+        "    int result = 1;\n    return result;"
+      ]
+    ]
+  }
+]

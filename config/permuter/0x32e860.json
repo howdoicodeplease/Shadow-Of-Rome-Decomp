@@ -1,0 +1,21 @@
+{
+  "address": "0x32e860",
+  "function": "init__14classRIGIDBODYFv",
+  "size": 156,
+  "source": "decomp/config/permuter/0x32e860.base.c",
+  "compiler": "3.0b38-030307",
+  "opt": "-O3",
+  "extra_flags": [
+    "-lang",
+    "c",
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "set_posture__14classRIGIDBODYFPfPA4_f=0x32e740"
+  ],
+  "compile_source": "decomp/config/permuter/0x32e860.compile.c"
+}

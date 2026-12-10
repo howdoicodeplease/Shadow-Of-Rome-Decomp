@@ -1,0 +1,19 @@
+{
+  "address": "0x1a7970",
+  "function": "efc0709_whip_light_core",
+  "size": 272,
+  "source": "decomp/config/permuter/0x1a7970.base.c",
+  "compile_source": "decomp/config/permuter/0x1a7970.base.perm.c",
+  "compiler": "3.0b38-030307",
+  "opt": "-O3",
+  "extra_flags": [
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "DAT_004ec270=0x4ec270"
+  ]
+}

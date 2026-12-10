@@ -1,0 +1,21 @@
+{
+  "address": "0x23fb80",
+  "function": "ik_world_calc",
+  "size": 340,
+  "source": "decomp/config/permuter/0x23fb80.base.c",
+  "compiler": "3.0b38-030307",
+  "opt": "-O3",
+  "extra_flags": [
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "ik_world_calc_sub=0x23fce0",
+    "DAT_004b0d70=0x4b0d70"
+  ],
+  "gp": "0x4b8a70",
+  "compile_source": "decomp/config/permuter/0x23fb80.base.perm.c"
+}

@@ -1,0 +1,26 @@
+{
+  "address": "0x2485f0",
+  "function": "around_wall_pos_get_main",
+  "size": 268,
+  "source": "decomp/config/permuter/0x2485f0.base.c",
+  "compile_source": "decomp/config/permuter/0x2485f0.base.perm.c",
+  "compiler": "3.0b38-030307",
+  "opt": "-O3",
+  "extra_flags": [
+    "-Cpp_exceptions=off",
+    "-sdatathreshold=0",
+    "-opt",
+    "full",
+    "-O3"
+  ],
+  "defsyms": [
+    "DAT_00458fb0=0x458fb0",
+    "DAT_004c8a60=0x4c8a60",
+    "Vu0_make_matrix_Y=0x133230",
+    "sceVu0ApplyMatrix=0x103000",
+    "sceVu0AddVector=0x103220",
+    "Adj_scr_line_check=0x153d20"
+  ],
+  "gp": "0x4b8a70",
+  "data": "0x458fb0"
+}
